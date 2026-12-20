@@ -56,11 +56,6 @@ mouse_default_cursor_shape = 8
 disabled = true
 text = "title_root_new"
 
-[node name="SwitchButton" type="Button" parent="TitleUI/TitleMenu/TitleOptions" unique_id=341485903]
-layout_mode = 2
-mouse_default_cursor_shape = 2
-text = "title_root_switch"
-
 [node name="SetButton" type="Button" parent="TitleUI/TitleMenu/TitleOptions" unique_id=456531742]
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -442,7 +437,6 @@ layout_mode = 2
 mouse_default_cursor_shape = 2
 text = "button_done"
 
-[connection signal="pressed" from="TitleUI/TitleMenu/TitleOptions/SwitchButton" to="." method="_on_switch_button_pressed"]
 [connection signal="pressed" from="TitleUI/TitleMenu/TitleOptions/SetButton" to="." method="_on_set_button_pressed"]
 [connection signal="pressed" from="TitleUI/TitleMenu/TitleOptions/ExitButton" to="." method="_on_exit_button_pressed"]
 [connection signal="pressed" from="TitleUI/SettingsMenu/SetOptions/GenButton" to="." method="_on_gen_button_pressed"]
