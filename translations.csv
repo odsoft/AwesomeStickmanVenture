@@ -15,7 +15,6 @@ erase_title,"HOLD UP!","ZACZEKAJ!","WARTE!","ATTENDS !","POČKEJ!"
 # --- TITLE SCREEN ---
 title_root_load,"Load game","Wczytaj grę","Spiel laden","Charger le jeu","Načíst hru"
 title_root_new,"New game","Nowa gra","Neues Spiel","Nouveau jeu","Nová hra"
-title_root_switch,"Switch user","Zmień użytkownika","Nutzer wechseln","Changer d'utilisateur","Změnit uživatele"
 title_root_set,"Settings","Ustawienia","Einstellungen","Paramètres","Nastavení"
 title_root_exit,"Close game","Zamknij grę","Spiel schließen","Fermer le jeu","Ukončit hru"
 # --- SETTINGS ---
@@ -55,13 +54,3 @@ set_access_shakeint,"Shake intensity","Intensywność wstrząsów","Intensität 
 set_access_flashred,"Reduce flashes","Ogranicz błyski","Blitze reduzieren","Réduire les flashs","Omezit záblesky"
 set_access_motionred,"Reduce motion","Ogranicz ruchy","Bewegung reduzieren","Réduire les mouvements","Omezit pohyb"
 set_access_cutscenered,"Skip optional cutscenes","Pomiń opcjonalne przerywniki","Optionale Zwischensequenzen überspringen","Passer les cinématiques facultatives","Přeskakovat volitelné scény"
-# --- USER SCREEN ---
-users_welcome,"Welcome to ASV!","Witamy w ASV!","Willkommen bei ASV!","Bienvenue sur ASV !","Vítej v ASV!"
-users_select,"Select a user...","Wybierz użytkownika...","Wähl einen Nutzer aus...","Sélectionne un utilisateur...","Vyber uživatele..."
-users_new,"New user...","Nowy użytkownik...","Neuer Nutzer...","Nouvel utilisateur...","Nový uživatel..."
-users_create,"Create","Utwórz","Erstellen","Créer","Vytvořit"
-users_error_none,"You need to select a user.","Musisz wybrać użytkownika.","Du musst einen Nutzer auswählen.","Tu dois sélectionner un utilisateur.","Musíš vybrat uživatele."
-users_error_exists,"This user already exists.","Ten użytkownik już istnieje.","Dieser Nutzer existiert bereits.","Cet utilisateur existe déjà.","Tento uživatel už existuje."
-users_error_noexist,"This user doesn't exist.","Ten użytkownik nie istnieje.","Dieser Nutzer existiert nicht.","Cet utilisateur n’existe pas.","Tento uživatel neexistuje."
-users_erase,"Erase user","Skasuj użytkownika","Nutzer löschen","Supprimer l’utilisateur","Smazat uživatele"
-users_eraseall,"Erase all users","Skasuj wszystkich","Alle Nutzer löschen","Supprimer tous les utilisateurs","Smazat všechny uživatele"
