@@ -100,8 +100,6 @@ func load_dirs() -> void:
 		datapath = OS.get_user_data_dir().path_join("ASV")
 	if not DirAccess.dir_exists_absolute(datapath):
 		DirAccess.make_dir_recursive_absolute(datapath)
-	if not DirAccess.dir_exists_absolute(datapath.path_join("users")):
-		DirAccess.make_dir_absolute(datapath.path_join("users"))
 
 func exit_game() -> void:
 	if can_exit:
