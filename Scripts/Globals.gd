@@ -76,6 +76,40 @@ const SETTINGS_ALLOWED = {
 	}
 }
 
+const SAVE_TEMPLATE = {
+	# template for a new save file
+	"difficulty": 1, # 0 - easy, 1 - normal, 2 - hard
+	"chances": 5, # max 99
+	"coins": {
+		"copper": 0, # max 999
+		"silver": 0, # max 999
+		"gold": 0 # max 999
+	},
+	"powerup": 0, # 0 - default, 1 - fire, 2 - air, 3 - electricity, 4 - water, 5 - ice
+	"lands": {
+		"in_land": 0, # where the player is
+		"last_locations": {
+			"0": 0,
+			"1": 0,
+			"2": 0,
+			"3": 0,
+			"4": 0,
+			"4-half": 0,
+			"5": 0,
+			"6": 0,
+			"6-half": 0,
+			"7": 0,
+			"8": 0,
+			"9": 0,
+			"10": 0,
+			"11": 0,
+			"12": 0,
+			"star": 0
+		} # where the player was in each land
+	},
+	"inventory": [] # item ids in player's inventory
+}
+
 # initialize data path and sources of truth
 var datapath = "" # path for game data directory
 var current_settings = {} # settings loaded into memory
