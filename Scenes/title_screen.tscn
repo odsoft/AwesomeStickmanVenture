@@ -47,13 +47,11 @@ grow_vertical = 2
 [node name="LoadButton" type="Button" parent="TitleUI/TitleMenu/TitleOptions" unique_id=1310890732]
 layout_mode = 2
 mouse_default_cursor_shape = 8
-disabled = true
 text = "title_root_load"
 
 [node name="NewButton" type="Button" parent="TitleUI/TitleMenu/TitleOptions" unique_id=689396934]
 layout_mode = 2
 mouse_default_cursor_shape = 8
-disabled = true
 text = "title_root_new"
 
 [node name="SetButton" type="Button" parent="TitleUI/TitleMenu/TitleOptions" unique_id=456531742]

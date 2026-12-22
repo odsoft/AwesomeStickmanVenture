@@ -79,7 +79,10 @@ const SETTINGS_ALLOWED = {
 const SAVE_TEMPLATE = {
 	# template for a new save file
 	"difficulty": 1, # 0 - easy, 1 - normal, 2 - hard
+	"continues_off": false, # no continue after game over
 	"chances": 5, # max 99
+	"continue_count": 0, # amount of continues used
+	"playtime": 0, # time played in seconds
 	"coins": {
 		"copper": 0, # max 999
 		"silver": 0, # max 999
