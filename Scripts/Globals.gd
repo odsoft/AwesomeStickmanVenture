@@ -264,7 +264,10 @@ func validate_save(path: String) -> bool:
 	if !FileAccess.file_exists(path):
 		return false
 	var file = FileAccess.open(path, FileAccess.READ)
+	if file == null:
+		return false
 	var data = bytes_to_var(file)
 	if typeof(data) != TYPE_DICTIONARY:
 		return false
+	file.close()
 	return true
