@@ -87,7 +87,7 @@ const SAVE_TEMPLATE = {
 	},
 	"powerup": 0, # 0 - default, 1 - fire, 2 - air, 3 - electricity, 4 - water, 5 - ice
 	"lands": {
-		"in_land": 0, # where the player is
+		"in_land": "0", # where the player is
 		"last_locations": {
 			"0": 0,
 			"1": 0,
@@ -259,3 +259,12 @@ func is_value_allowed(section: String, key: String, value) -> bool:
 		return value >= min_val and value <= max_val
 	else:
 		return value in allowed_rule
+
+func validate_save(path: String) -> bool:
+	if !FileAccess.file_exists(path):
+		return false
+	var file = FileAccess.open(path, FileAccess.READ)
+	var data = bytes_to_var(file)
+	if typeof(data) != TYPE_DICTIONARY:
+		return false
+	return true
