@@ -187,10 +187,6 @@ func _on_erase_set_button_pressed() -> void:
 	$TitleUI/SettingsGeneralMenu/EraseConfirm.visible = true
 	SfxPlayer.play_effect("click-normal")
 
-func _on_user_error_cancel_pressed() -> void:
-	$TitleUI/UserMenu/ErrorPopup.visible = false
-	SfxPlayer.play_effect("click-back")
-
 
 func _on_contact_button_pressed() -> void:
 	OS.shell_open("mailto:odsoftdev@pm.me")
@@ -209,3 +205,15 @@ func _on_fps_button_toggled(toggled_on: bool) -> void:
 		SfxPlayer.play_effect("click-normal")
 	else:
 		SfxPlayer.play_effect("click-back")
+
+
+func _on_new_button_pressed() -> void:
+	$TitleUI/TitleMenu.visible = false
+	$TitleUI/NewGameMenu.visible = true
+	SfxPlayer.play_effect("click-normal")
+
+
+func _on_new_game_back_button_pressed() -> void:
+	$TitleUI/NewGameMenu.visible = false
+	$TitleUI/TitleMenu.visible = true
+	SfxPlayer.play_effect("click-back")

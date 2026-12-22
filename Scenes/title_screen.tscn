@@ -51,7 +51,7 @@ text = "title_root_load"
 
 [node name="NewButton" type="Button" parent="TitleUI/TitleMenu/TitleOptions" unique_id=689396934]
 layout_mode = 2
-mouse_default_cursor_shape = 8
+mouse_default_cursor_shape = 2
 text = "title_root_new"
 
 [node name="SetButton" type="Button" parent="TitleUI/TitleMenu/TitleOptions" unique_id=456531742]
@@ -89,9 +89,9 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -64.5
+offset_left = -100.0
 offset_top = -142.0
-offset_right = 64.5
+offset_right = 100.0
 offset_bottom = 142.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -106,16 +106,6 @@ vertical_alignment = 1
 layout_mode = 2
 mouse_default_cursor_shape = 2
 text = "button_cancel"
-
-[node name="BuildLabel" type="Label" parent="TitleUI/NewGameMenu" unique_id=1375505300]
-anchors_preset = 2
-anchor_top = 1.0
-anchor_bottom = 1.0
-offset_top = -25.0
-offset_right = 40.0
-grow_vertical = 0
-text = "x.x.x"
-label_settings = SubResource("LabelSettings_p3fck")
 
 [node name="SettingsMenu" type="CanvasLayer" parent="TitleUI" unique_id=1997028052]
 visible = false
@@ -473,8 +463,10 @@ layout_mode = 2
 mouse_default_cursor_shape = 2
 text = "button_done"
 
+[connection signal="pressed" from="TitleUI/TitleMenu/TitleOptions/NewButton" to="." method="_on_new_button_pressed"]
 [connection signal="pressed" from="TitleUI/TitleMenu/TitleOptions/SetButton" to="." method="_on_set_button_pressed"]
 [connection signal="pressed" from="TitleUI/TitleMenu/TitleOptions/ExitButton" to="." method="_on_exit_button_pressed"]
+[connection signal="pressed" from="TitleUI/NewGameMenu/NewGameOptions/NewGameBackButton" to="." method="_on_new_game_back_button_pressed"]
 [connection signal="pressed" from="TitleUI/SettingsMenu/SetOptions/GenButton" to="." method="_on_gen_button_pressed"]
 [connection signal="pressed" from="TitleUI/SettingsMenu/SetOptions/VidButton" to="." method="_on_vid_button_pressed"]
 [connection signal="pressed" from="TitleUI/SettingsMenu/SetOptions/AudButton" to="." method="_on_aud_button_pressed"]

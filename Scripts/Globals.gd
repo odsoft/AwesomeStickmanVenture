@@ -19,6 +19,8 @@ func _notification(what: int) -> void:
 		if get_tree().current_scene.name == "TitleScreen":
 			exit_game()
 
+const ITEMS = [] # item registry
+
 const DEFAULT_SETTINGS = {
 	# template for a new settings file
 	"general": {
@@ -108,7 +110,8 @@ const SAVE_TEMPLATE = {
 			"11": 0,
 			"12": 0,
 			"star": 0
-		} # where the player was in each land
+		}, # where the player was in each land
+		"unlocked_gates": [] # gate ids on land maps
 	},
 	"inventory": [] # item ids in player's inventory
 }
@@ -293,6 +296,19 @@ func load_save(path: String) -> void:
 	if file == null:
 		return
 	current_save_data = file.get_var()
+	if current_save_data["difficulty"] not in [0, 1, 2]:
+		current_save_data["difficulty"] = SAVE_TEMPLATE["difficulty"]
+	if 1 <= current_save_data["chances"] <= 99:
+		current_save_data["chances"] = SAVE_TEMPLATE["chances"]
+	for i in current_save_data["coins"]:
+		if 0 <= current_save_data["coins"][i] <= 999:
+			current_save_data["coins"][i] = SAVE_TEMPLATE["coins"][i]
+	for i in SAVE_TEMPLATE["lands"]["last_locations"]:
+		if i not in current_save_data["lands"]["last_locations"]:
+			current_save_data["lands"]["last_locations"][i] = SAVE_TEMPLATE["lands"]["last_locations"][i]
+	for i in current_save_data["inventory"]:
+		if i not in ITEMS:
+			current_save_data["inventory"].remove(i)
 	file.close()
 
 func save_save(path: String):
