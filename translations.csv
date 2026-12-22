@@ -54,3 +54,9 @@ set_access_shakeint,"Shake intensity","Intensywność wstrząsów","Intensität 
 set_access_flashred,"Reduce flashes","Ogranicz błyski","Blitze reduzieren","Réduire les flashs","Omezit záblesky"
 set_access_motionred,"Reduce motion","Ogranicz ruchy","Bewegung reduzieren","Réduire les mouvements","Omezit pohyb"
 set_access_cutscenered,"Skip optional cutscenes","Pomiń opcjonalne przerywniki","Optionale Zwischensequenzen überspringen","Passer les cinématiques facultatives","Přeskakovat volitelné scény"
+# --- NEW GAME MENU ---
+diff_header,"Difficulty","Poziom trudności","Schwierigkeit","Niveau de difficulté",
+diff_easy,"Easy","Łatwy","Einfach","Facile",
+diff_normal,"Normal","Normalny","Normal","Normal",
+diff_hard,"Hard","Trudny","Schwer","Difficile",
+disable_continues,"Disable continues","Wyłącz kontynuowanie","Fortsetzen deaktivieren","Désactiver les continuations",
