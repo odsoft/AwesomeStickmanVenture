@@ -284,3 +284,22 @@ func new_save(path: String, template: Dictionary) -> void:
 	if file == null:
 		return
 	file.store_var(template)
+	file.close()
+
+func load_save(path: String) -> void:
+	if !FileAccess.file_exists(path):
+		return
+	var file = FileAccess.open(path, FileAccess.READ)
+	if file == null:
+		return
+	current_save_data = file.get_var()
+	file.close()
+
+func save_save(path: String):
+	if !FileAccess.file_exists(path):
+		return
+	var file = FileAccess.open(path, FileAccess.WRITE)
+	if file == null:
+		return
+	file.store_var(current_save_data)
+	file.close()
