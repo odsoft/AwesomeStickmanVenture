@@ -266,8 +266,18 @@ func validate_save(path: String) -> bool:
 	var file = FileAccess.open(path, FileAccess.READ)
 	if file == null:
 		return false
-	var data = bytes_to_var(file)
+	var data = file.get_var()
 	if typeof(data) != TYPE_DICTIONARY:
 		return false
 	file.close()
 	return true
+
+func new_save(path: String, template: Dictionary) -> void:
+	if FileAccess.file_exists(path.path_join("save.dat")) or DirAccess.dir_exists_absolute(path.path_join("save.dat")):
+		var e = DirAccess.remove_absolute(path.path_join("save.dat"))
+		if e != OK:
+			return
+	var file = FileAccess.open(path.path_join("save.dat"),FileAccess.WRITE)
+	if file == null:
+		return
+	file.store_var(template)
