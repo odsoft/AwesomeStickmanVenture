@@ -214,9 +214,11 @@ func _on_new_button_pressed() -> void:
 	$TitleUI/TitleMenu.visible = false
 	$TitleUI/NewGameMenu.visible = true
 	SfxPlayer.play_effect("click-normal")
+	Globals.current_save_data = Globals.SAVE_TEMPLATE.duplicate(true)
 
 
 func _on_new_game_back_button_pressed() -> void:
 	$TitleUI/NewGameMenu.visible = false
 	$TitleUI/TitleMenu.visible = true
 	SfxPlayer.play_effect("click-back")
+	Globals.current_save_data.clear()
