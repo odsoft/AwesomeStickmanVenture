@@ -113,7 +113,8 @@ const SAVE_TEMPLATE = {
 		}, # where the player was in each land
 		"unlocked_gates": [] # gate ids on land maps
 	},
-	"inventory": [] # item ids in player's inventory
+	"inventory": [], # item ids in player's inventory
+	"cutscenes": [] # played cutscenes
 }
 
 # initialize data path and sources of truth

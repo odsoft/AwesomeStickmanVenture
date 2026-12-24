@@ -46,7 +46,7 @@ grow_vertical = 2
 
 [node name="LoadButton" type="Button" parent="TitleUI/TitleMenu/TitleOptions" unique_id=1310890732]
 layout_mode = 2
-mouse_default_cursor_shape = 8
+mouse_default_cursor_shape = 2
 text = "title_root_load"
 
 [node name="NewButton" type="Button" parent="TitleUI/TitleMenu/TitleOptions" unique_id=689396934]
@@ -90,9 +90,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -100.0
-offset_top = -142.0
+offset_top = -81.0
 offset_right = 100.0
-offset_bottom = 142.0
+offset_bottom = 203.0
 grow_horizontal = 2
 grow_vertical = 2
 
@@ -101,6 +101,28 @@ layout_mode = 2
 text = "title_root_new"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="DifficultyButton" type="OptionButton" parent="TitleUI/NewGameMenu/NewGameOptions" unique_id=1188790091]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+selected = 1
+item_count = 3
+popup/item_0/text = "diff_easy"
+popup/item_0/id = 0
+popup/item_1/text = "diff_normal"
+popup/item_1/id = 1
+popup/item_2/text = "diff_hard"
+popup/item_2/id = 2
+
+[node name="NoContButton" type="CheckButton" parent="TitleUI/NewGameMenu/NewGameOptions" unique_id=597710835]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+text = "disable_continues"
+
+[node name="NewGameStartButton" type="Button" parent="TitleUI/NewGameMenu/NewGameOptions" unique_id=651773351]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+text = "button_start"
 
 [node name="NewGameBackButton" type="Button" parent="TitleUI/NewGameMenu/NewGameOptions" unique_id=1043647601]
 layout_mode = 2

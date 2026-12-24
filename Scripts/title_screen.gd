@@ -5,6 +5,9 @@ func _ready() -> void:
 	MusicPlayer.play_music("title")
 	Fade.fade_in()
 	Globals.can_exit = true
+	if !Globals.validate_save(Globals.datapath.path_join("save.dat")):
+		$TitleUI/TitleMenu/TitleOptions/LoadButton.disabled = true
+		$TitleUI/TitleMenu/TitleOptions/LoadButton.mouse_default_cursor_shape = CURSOR_FORBIDDEN
 
 func _on_exit_button_pressed() -> void:
 	SfxPlayer.play_effect("click-back")

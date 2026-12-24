@@ -12,6 +12,7 @@ switch_off,"OFF","WYŁ","AUS","ARR","VYP"
 ask_sure,"Are you sure?","Czy na pewno?","Bist du sicher?","Es-tu sûr ?","Opravdu?"
 error_title,"Error","Błąd","Fehler","Erreur","Chyba"
 erase_title,"HOLD UP!","ZACZEKAJ!","WARTE!","ATTENDS !","POČKEJ!"
+button_start,"Let's go!","Do dzieła!","Los geht's!","Allons-y !",
 # --- TITLE SCREEN ---
 title_root_load,"Load game","Wczytaj grę","Spiel laden","Charger le jeu","Načíst hru"
 title_root_new,"New game","Nowa gra","Neues Spiel","Nouveau jeu","Nová hra"
